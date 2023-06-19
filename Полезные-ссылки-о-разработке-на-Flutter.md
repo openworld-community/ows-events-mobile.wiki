@@ -1,0 +1,2 @@
+* Статья о встраивании во Flutter нативных компонентов: https://blog.codemagic.io/working-with-native-elements/
+* Flutter архитектура с использованием Riverpod: https://codewithandrea.com/articles/flutter-app-architecture-riverpod-introduction/
